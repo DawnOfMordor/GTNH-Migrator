@@ -4,6 +4,14 @@
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions correspond to Git tags.
 
+## [0.5.9] — 2026-12-26
+
+### Features
+
+- The main window remembers the entered `.minecraft` paths of the old and new instances and restores them on the next launch.
+
+[0.5.9]: https://github.com/DawnOfMordor/GTNH-Migrator/releases/tag/v0.5.9
+
 ## [0.5.8] — 2026-12-25
 
 First public release of GTNH Migrator.

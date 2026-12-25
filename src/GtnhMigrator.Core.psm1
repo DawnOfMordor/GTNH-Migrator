@@ -1,6 +1,6 @@
 ﻿Set-StrictMode -Version 2.0
 
-$script:ToolVersion = '0.5.8'
+$script:ToolVersion = '0.5.9'
 $script:Utf8NoBom = New-Object System.Text.UTF8Encoding($false)
 $script:GtnhLanguageCode = 'ru_RU'
 $script:GtnhLocaleCache = @{}

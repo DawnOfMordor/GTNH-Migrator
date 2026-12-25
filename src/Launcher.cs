@@ -8,8 +8,8 @@ using System.Windows.Forms;
 [assembly: AssemblyTitle("GTNH Migrator")]
 [assembly: AssemblyDescription("GTNH instance migration tool launcher")]
 [assembly: AssemblyProduct("GTNH Migrator")]
-[assembly: AssemblyVersion("0.5.8.0")]
-[assembly: AssemblyFileVersion("0.5.8.0")]
+[assembly: AssemblyVersion("0.5.9.0")]
+[assembly: AssemblyFileVersion("0.5.9.0")]
 
 namespace GtnhMigrator
 {

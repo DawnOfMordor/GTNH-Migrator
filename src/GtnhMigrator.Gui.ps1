@@ -15,6 +15,7 @@ $script:ModulePath = Join-Path $PSScriptRoot 'GtnhMigrator.Core.psm1'
 $script:ProfilesDir = Join-Path $script:AppRoot 'profiles'
 $script:Window = $null
 $script:Ui = @{}
+$script:UiSettings = @{ lastProfileFile = ''; sourceRoot = ''; targetRoot = '' }
 $script:State = @{}
 $script:Palette = @{}
 $script:BrushCache = @{}
@@ -123,33 +124,70 @@ function Get-UiSettingsPath {
     return (Join-GtnhFullPath -Root $script:ProfilesDir -Relative '.state\ui.json')
 }
 
-function Get-UiSavedProfileFile {
+function Read-UiSettings {
+    $settings = @{ lastProfileFile = ''; sourceRoot = ''; targetRoot = '' }
     $path = Get-UiSettingsPath
     try {
-        if (-not [IO.File]::Exists((ConvertTo-GtnhExtendedPath $path))) { return '' }
+        if (-not [IO.File]::Exists((ConvertTo-GtnhExtendedPath $path))) { return $settings }
         $saved = ([IO.File]::ReadAllText((ConvertTo-GtnhExtendedPath $path), [Text.Encoding]::UTF8) | ConvertFrom-Json)
-        $file = [string]$saved.lastProfileFile
-        if ([string]::IsNullOrWhiteSpace($file)) { return '' }
-        if (-not [string]::Equals([IO.Path]::GetFileName($file), $file, [StringComparison]::OrdinalIgnoreCase)) { return '' }
-        return $file
+        if ($null -eq $saved) { return $settings }
+        $fileProperty = $saved.PSObject.Properties['lastProfileFile']
+        if ($null -ne $fileProperty -and $null -ne $fileProperty.Value) {
+            $file = [string]$fileProperty.Value
+            if (-not [string]::IsNullOrWhiteSpace($file) -and [string]::Equals([IO.Path]::GetFileName($file), $file, [StringComparison]::OrdinalIgnoreCase)) {
+                $settings.lastProfileFile = $file
+            }
+        }
+        foreach ($name in @('sourceRoot', 'targetRoot')) {
+            $property = $saved.PSObject.Properties[$name]
+            if ($null -ne $property -and $null -ne $property.Value) { $settings[$name] = [string]$property.Value }
+        }
     } catch {
-        Write-UiLog "Не удалось прочитать сохранённый выбор профиля: $($_.Exception.Message)"
-        return ''
+        Write-UiLog "Не удалось прочитать сохранённые параметры: $($_.Exception.Message)"
+    }
+    return $settings
+}
+
+function Save-UiSettings {
+    try {
+        $path = Get-UiSettingsPath
+        $directory = [IO.Path]::GetDirectoryName($path)
+        [void][IO.Directory]::CreateDirectory((ConvertTo-GtnhExtendedPath $directory))
+        $payload = [ordered]@{
+            lastProfileFile = [string]$script:UiSettings.lastProfileFile
+            sourceRoot      = [string]$script:UiSettings.sourceRoot
+            targetRoot      = [string]$script:UiSettings.targetRoot
+        }
+        [IO.File]::WriteAllText((ConvertTo-GtnhExtendedPath $path), ($payload | ConvertTo-Json -Depth 3), [Text.UTF8Encoding]::new($false))
+    } catch {
+        Write-UiLog "Не удалось сохранить параметры интерфейса: $($_.Exception.Message)"
     }
 }
 
 function Save-UiSelectedProfile {
     param([AllowEmptyString()][string]$FileName)
     if ([string]::IsNullOrWhiteSpace($FileName)) { return }
-    try {
-        $path = Get-UiSettingsPath
-        $directory = [IO.Path]::GetDirectoryName($path)
-        [void][IO.Directory]::CreateDirectory((ConvertTo-GtnhExtendedPath $directory))
-        $payload = [ordered]@{ lastProfileFile = $FileName }
-        [IO.File]::WriteAllText((ConvertTo-GtnhExtendedPath $path), ($payload | ConvertTo-Json -Depth 3), [Text.UTF8Encoding]::new($false))
-    } catch {
-        Write-UiLog "Не удалось сохранить выбор профиля: $($_.Exception.Message)"
+    if ([string]$script:UiSettings.lastProfileFile -eq $FileName) { return }
+    $script:UiSettings.lastProfileFile = $FileName
+    Save-UiSettings
+}
+
+function Save-UiPaths {
+    $source = ([string]$script:Ui.SourceBox.Text).Trim()
+    $target = ([string]$script:Ui.TargetBox.Text).Trim()
+    if ([string]$script:UiSettings.sourceRoot -eq $source -and [string]$script:UiSettings.targetRoot -eq $target) { return }
+    $script:UiSettings.sourceRoot = $source
+    $script:UiSettings.targetRoot = $target
+    Save-UiSettings
+}
+
+function Get-UiSavedProfileFile {
+    $file = [string]$script:UiSettings.lastProfileFile
+    if ([string]::IsNullOrWhiteSpace($file)) { return '' }
+    if (-not [string]::Equals([IO.Path]::GetFileName($file), $file, [StringComparison]::OrdinalIgnoreCase)) {
+        return ''
     }
+    return $file
 }
 
 function Get-UiSavedLanguage {
@@ -1020,6 +1058,7 @@ function Register-UiEvents {
                 Show-UiMessage 'Дождитесь завершения операции.' 'Операция выполняется' ([Windows.MessageBoxImage]::Information)
             }
         }
+        if (-not [bool]$eventArgs.Cancel) { Save-UiPaths }
     })
 }
 
@@ -1035,6 +1074,7 @@ function Initialize-Ui {
         Timer = $null
         CloseAfterCancel = $false
     }
+    $script:UiSettings = Read-UiSettings
     Initialize-UiPalette
     $timer = New-Object Windows.Threading.DispatcherTimer
     $timer.Interval = [TimeSpan]::FromMilliseconds(80)
@@ -1043,8 +1083,12 @@ function Initialize-Ui {
 
     $script:State.Suppress = $true
     try {
-        if (-not [string]::IsNullOrWhiteSpace($script:InitialSource)) { $script:Ui.SourceBox.Text = $script:InitialSource }
-        if (-not [string]::IsNullOrWhiteSpace($script:InitialTarget)) { $script:Ui.TargetBox.Text = $script:InitialTarget }
+        $initialSourceText = [string]$script:InitialSource
+        if ([string]::IsNullOrWhiteSpace($initialSourceText)) { $initialSourceText = [string]$script:UiSettings.sourceRoot }
+        $initialTargetText = [string]$script:InitialTarget
+        if ([string]::IsNullOrWhiteSpace($initialTargetText)) { $initialTargetText = [string]$script:UiSettings.targetRoot }
+        if (-not [string]::IsNullOrWhiteSpace($initialSourceText)) { $script:Ui.SourceBox.Text = $initialSourceText }
+        if (-not [string]::IsNullOrWhiteSpace($initialTargetText)) { $script:Ui.TargetBox.Text = $initialTargetText }
     } finally {
         $script:State.Suppress = $false
     }
