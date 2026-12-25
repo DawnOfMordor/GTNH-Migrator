@@ -1,0 +1,29 @@
+# Runtime data and private user profiles
+/backups/
+/logs/
+/profiles/.backups/
+/profiles/.state/
+/profiles/my-*.profile.json
+
+# Local checks and temporary files
+/.ui-smoke/
+/.release-check/
+/.release-stage/
+*.tmp
+
+# Build outputs and local GitHub-release assets
+/GTNH-Migrator.exe
+/release/
+
+# Editors and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.user
+
+# Internal development documentation
+/docs/RELEASING.md
+/docs/RULES.md
+/CONTRIBUTING.md

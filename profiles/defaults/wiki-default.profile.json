@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "name": "wiki default",
+  "description": "Рекомендации wiki GTNH (Installing and Migrating). config и mods целиком не переносятся; свои файлы и папки добавляйте в «Уникальные правила».",
+  "rules": [
+    {
+      "id": "vending-favourites",
+      "title": "Автоматы: избранное",
+      "source": "config/vendingmachine/favourites",
+      "destination": "config/vendingmachine/favourites",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "config-shaders-properties",
+      "title": "shaders.properties",
+      "source": "config/shaders.properties",
+      "destination": "config/shaders.properties",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "esm",
+      "title": "ESM: звуки",
+      "source": "ESM",
+      "destination": "ESM",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "journeymap",
+      "title": "JourneyMap",
+      "source": "journeymap",
+      "destination": "journeymap",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "resourcepacks",
+      "title": "Ресурспаки",
+      "source": "resourcepacks",
+      "destination": "resourcepacks",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "saves",
+      "title": "Миры и NEI",
+      "source": "saves",
+      "destination": "saves",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "schematics",
+      "title": "Схематики",
+      "source": "schematics",
+      "destination": "schematics",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "screenshots",
+      "title": "Скриншоты",
+      "source": "screenshots",
+      "destination": "screenshots",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "shaderpacks",
+      "title": "Шейдерпаки",
+      "source": "shaderpacks",
+      "destination": "shaderpacks",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "tc-node-tracker",
+      "title": "TCNodeTracker",
+      "source": "TCNodeTracker",
+      "destination": "TCNodeTracker",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "visual-prospecting",
+      "title": "VisualProspecting",
+      "source": "visualprospecting",
+      "destination": "visualprospecting",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "botania-vars",
+      "title": "BotaniaVars.dat",
+      "source": "BotaniaVars.dat",
+      "destination": "BotaniaVars.dat",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "localconfig",
+      "title": "localconfig.cfg",
+      "source": "localconfig.cfg",
+      "destination": "localconfig.cfg",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "options",
+      "title": "options.txt",
+      "source": "options.txt",
+      "destination": "options.txt",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "optionsnf",
+      "title": "optionsnf.txt",
+      "source": "optionsnf.txt",
+      "destination": "optionsnf.txt",
+      "mode": "replace",
+      "required": false
+    },
+    {
+      "id": "servers-dat",
+      "title": "servers.dat",
+      "source": "servers.dat",
+      "destination": "servers.dat",
+      "mode": "replace",
+      "required": false
+    }
+  ]
+}

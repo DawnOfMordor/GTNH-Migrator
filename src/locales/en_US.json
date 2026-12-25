@@ -1,0 +1,1528 @@
+{
+  "locale": "en_US",
+  "name": "English",
+  "exact": [
+    {
+      "source": "1   Папки .minecraft",
+      "target": "1   .minecraft folders"
+    },
+    {
+      "source": "2   Профиль",
+      "target": "2   Profile"
+    },
+    {
+      "source": "3   План",
+      "target": "3   Plan"
+    },
+    {
+      "source": "Windows 11  ·  локально",
+      "target": "Windows 11  ·  local"
+    },
+    {
+      "source": "Перенос инстансов GTNH",
+      "target": "GTNH instance migration"
+    },
+    {
+      "source": "Старый",
+      "target": "Old"
+    },
+    {
+      "source": "Новый",
+      "target": "New"
+    },
+    {
+      "source": "Обзор…",
+      "target": "Browse…"
+    },
+    {
+      "source": "Создать свой профиль…",
+      "target": "Create own profile…"
+    },
+    {
+      "source": "Изменить базу…",
+      "target": "Edit base…"
+    },
+    {
+      "source": "Папка профилей",
+      "target": "Profiles folder"
+    },
+    {
+      "source": "Обновить",
+      "target": "Refresh"
+    },
+    {
+      "source": "Проверить",
+      "target": "Check"
+    },
+    {
+      "source": "Выполнить",
+      "target": "Execute"
+    },
+    {
+      "source": "Отменить",
+      "target": "Cancel"
+    },
+    {
+      "source": "Готово",
+      "target": "Done"
+    },
+    {
+      "source": "Откатить",
+      "target": "Roll back"
+    },
+    {
+      "source": "Здесь появится план",
+      "target": "The plan will appear here"
+    },
+    {
+      "source": "Выберите инстансы и профиль, затем нажмите «Проверить».",
+      "target": "Choose instances and a profile, then click “Check”."
+    },
+    {
+      "source": "Проверка ничего не записывает.",
+      "target": "Checking does not write anything."
+    },
+    {
+      "source": "Правила",
+      "target": "Rules"
+    },
+    {
+      "source": "Проблемы",
+      "target": "Problems"
+    },
+    {
+      "source": "Действие",
+      "target": "Action"
+    },
+    {
+      "source": "Правило",
+      "target": "Rule"
+    },
+    {
+      "source": "Откуда",
+      "target": "Source"
+    },
+    {
+      "source": "Куда",
+      "target": "Destination"
+    },
+    {
+      "source": "Режим",
+      "target": "Mode"
+    },
+    {
+      "source": "Тип",
+      "target": "Type"
+    },
+    {
+      "source": "Что произошло",
+      "target": "What happened"
+    },
+    {
+      "source": "Добавить: ",
+      "target": "Add: "
+    },
+    {
+      "source": "Заменить: ",
+      "target": "Replace: "
+    },
+    {
+      "source": "Пропустить: ",
+      "target": "Skip: "
+    },
+    {
+      "source": "Совпадает: ",
+      "target": "Matches: "
+    },
+    {
+      "source": "С ошибками: ",
+      "target": "With errors: "
+    },
+    {
+      "source": "Правил для сравнения нет.",
+      "target": "No rules to compare."
+    },
+    {
+      "source": "Ошибок и предупреждений нет.",
+      "target": "No errors or warnings."
+    },
+    {
+      "source": "Папка исходного инстанса. Не изменяется миграцией.",
+      "target": "Source instance .minecraft folder. Never changed by the migration."
+    },
+    {
+      "source": "Папка целевого инстанса. В неё добавляются и заменяются файлы.",
+      "target": "Target instance .minecraft folder. Files are added to or replaced in it."
+    },
+    {
+      "source": "Открыть редактор базового профиля wiki default",
+      "target": "Open the wiki default base profile editor"
+    },
+    {
+      "source": "Создать свой профиль на основе wiki default.",
+      "target": "Create a profile based on wiki default."
+    },
+    {
+      "source": "Изменить уникальные правила. Правила базы здесь не изменяются.",
+      "target": "Edit unique rules. Base rules are not changed here."
+    },
+    {
+      "source": "Изменить правила базы. Изменения затронут все профили.",
+      "target": "Edit the base rules. The changes affect all profiles."
+    },
+    {
+      "source": "Исправьте профиль и нажмите «Обновить».",
+      "target": "Fix the profile and click “Refresh”."
+    },
+    {
+      "source": "В папке profiles нет корректных профилей.",
+      "target": "No valid profiles found in the profiles folder."
+    },
+    {
+      "source": "wiki default · $($profile.EnabledRuleCount) правил",
+      "target": "wiki default · $($profile.EnabledRuleCount) rules"
+    },
+    {
+      "source": "Свой профиль",
+      "target": "Own profile"
+    },
+    {
+      "source": "Профили не найдены",
+      "target": "No profiles found"
+    },
+    {
+      "source": "Ошибка профиля: $($item.Error)",
+      "target": "Profile error: $($item.Error)"
+    },
+    {
+      "source": "Уникальные правила…",
+      "target": "Unique rules…"
+    },
+    {
+      "source": "Уникальные правила: $additions…",
+      "target": "Unique rules: $additions…"
+    },
+    {
+      "source": "База: wiki default ($($profile.BaseRuleCount)) · уникальных правил: $additions",
+      "target": "Base: wiki default ($($profile.BaseRuleCount)) · unique rules: $additions"
+    },
+    {
+      "source": "База wiki default",
+      "target": "wiki default base"
+    },
+    {
+      "source": "База wiki default обновлена.",
+      "target": "wiki default base updated."
+    },
+    {
+      "source": "База изменена.",
+      "target": "Base changed."
+    },
+    {
+      "source": "Проверка отменена.",
+      "target": "Check cancelled."
+    },
+    {
+      "source": "Проверка выполняется",
+      "target": "Check in progress"
+    },
+    {
+      "source": "Проверка выполняется.",
+      "target": "Check in progress."
+    },
+    {
+      "source": "Операция выполняется",
+      "target": "Operation in progress"
+    },
+    {
+      "source": "Подтверждение",
+      "target": "Confirmation"
+    },
+    {
+      "source": "Подтверждение миграции",
+      "target": "Confirm migration"
+    },
+    {
+      "source": "Откат миграции",
+      "target": "Rollback migration"
+    },
+    {
+      "source": "Миграция завершена",
+      "target": "Migration complete"
+    },
+    {
+      "source": "Миграция завершена.",
+      "target": "Migration complete."
+    },
+    {
+      "source": "Миграция не выполнена.",
+      "target": "Migration was not completed."
+    },
+    {
+      "source": "Откат завершён",
+      "target": "Rollback complete"
+    },
+    {
+      "source": "Откат завершён.",
+      "target": "Rollback complete."
+    },
+    {
+      "source": "Откат выполнен",
+      "target": "Rollback complete"
+    },
+    {
+      "source": "Откат не выполнен",
+      "target": "Rollback not completed"
+    },
+    {
+      "source": "Откат не выполнен.",
+      "target": "Rollback was not completed."
+    },
+    {
+      "source": "Уже откатано",
+      "target": "Already rolled back"
+    },
+    {
+      "source": "Ошибка миграции",
+      "target": "Migration error"
+    },
+    {
+      "source": "Ошибка миграции.",
+      "target": "Migration error."
+    },
+    {
+      "source": "План не построен",
+      "target": "Plan not built"
+    },
+    {
+      "source": "План не построен.",
+      "target": "Plan not built."
+    },
+    {
+      "source": "Параметры изменены.",
+      "target": "Parameters changed."
+    },
+    {
+      "source": "Профиль изменён.",
+      "target": "Profile changed."
+    },
+    {
+      "source": "Профиль обновлён.",
+      "target": "Profile updated."
+    },
+    {
+      "source": "Список обновлён.",
+      "target": "List refreshed."
+    },
+    {
+      "source": "Подготовка…",
+      "target": "Preparing…"
+    },
+    {
+      "source": "Останавливаю проверку…",
+      "target": "Cancelling check…"
+    },
+    {
+      "source": "Неизвестная фоновая операция: $OperationName",
+      "target": "Unknown background operation: $OperationName"
+    },
+    {
+      "source": "Фоновая операция завершилась без результата.",
+      "target": "Background operation finished without a result."
+    },
+    {
+      "source": "Внутренняя ошибка интерфейса:`n",
+      "target": "Internal UI error:`n"
+    },
+    {
+      "source": "Нужна папка .minecraft",
+      "target": ".minecraft folder required"
+    },
+    {
+      "source": "Папка .minecraft старого инстанса",
+      "target": "Old instance .minecraft folder"
+    },
+    {
+      "source": "Папка .minecraft нового инстанса",
+      "target": "New instance .minecraft folder"
+    },
+    {
+      "source": "Укажите папку .minecraft старого инстанса.",
+      "target": "Select the .minecraft folder of the old instance."
+    },
+    {
+      "source": "Укажите папку .minecraft нового инстанса.",
+      "target": "Select the .minecraft folder of the new instance."
+    },
+    {
+      "source": "Выберите корректный профиль.",
+      "target": "Select a valid profile."
+    },
+    {
+      "source": "Профиль",
+      "target": "Profile"
+    },
+    {
+      "source": "Профили",
+      "target": "Profiles"
+    },
+    {
+      "source": "Не удалось загрузить главное окно из XAML.",
+      "target": "Could not load the main window from XAML."
+    },
+    {
+      "source": "Дождитесь завершения операции.",
+      "target": "Wait for the current operation to finish."
+    },
+    {
+      "source": "Идёт проверка файлов.`n`nОстановить проверку и закрыть приложение?",
+      "target": "A file check is running.\n\nStop the check and close the application?"
+    },
+    {
+      "source": "Идёт проверка файлов.",
+      "target": "A file check is running."
+    },
+    {
+      "source": "Остановить проверку и закрыть приложение?",
+      "target": "Stop the check and close the application?"
+    },
+    {
+      "source": "Выполнить миграцию?",
+      "target": "Execute migration?"
+    },
+    {
+      "source": "Продолжить?",
+      "target": "Continue?"
+    },
+    {
+      "source": "Заменяемые файлы будут сохранены в резервной копии.",
+      "target": "Replaced files will be saved in the backup."
+    },
+    {
+      "source": "Правила-папки переносятся целиком. Исходная папка не изменится.",
+      "target": "Folder rules are copied in full. The source folder is not changed."
+    },
+    {
+      "source": "Перед продолжением убедитесь, что игра закрыта.",
+      "target": "Make sure the game is closed before continuing."
+    },
+    {
+      "source": "Добавленные файлы будут удалены, заменённые — восстановлены.",
+      "target": "Added files will be deleted; replaced files will be restored."
+    },
+    {
+      "source": "Изменённые после миграции файлы блокируют откат.",
+      "target": "Files changed after migration block rollback."
+    },
+    {
+      "source": "Восстановить файлы по журналу?",
+      "target": "Restore files from the journal?"
+    },
+    {
+      "source": "Оставлены непустые папки:",
+      "target": "Non-empty folders left untouched:"
+    },
+    {
+      "source": "Скопировано:",
+      "target": "Copied:"
+    },
+    {
+      "source": "Резервная копия:",
+      "target": "Backup:"
+    },
+    {
+      "source": "Проверка",
+      "target": "Check"
+    },
+    {
+      "source": "План",
+      "target": "Plan"
+    },
+    {
+      "source": "Уникальные правила",
+      "target": "Unique rules"
+    },
+    {
+      "source": "Уникальные правила — GTNH Migrator",
+      "target": "Unique rules — GTNH Migrator"
+    },
+    {
+      "source": "＋  Файл",
+      "target": "＋  File"
+    },
+    {
+      "source": "＋  Папка",
+      "target": "＋  Folder"
+    },
+    {
+      "source": "Правило…",
+      "target": "Rule…"
+    },
+    {
+      "source": "Изменить",
+      "target": "Edit"
+    },
+    {
+      "source": "Удалить",
+      "target": "Delete"
+    },
+    {
+      "source": "Сбросить к стандарту",
+      "target": "Reset to stock"
+    },
+    {
+      "source": "Отмена",
+      "target": "Cancel"
+    },
+    {
+      "source": "Сохранить",
+      "target": "Save"
+    },
+    {
+      "source": "База: wiki default",
+      "target": "Base: wiki default"
+    },
+    {
+      "source": "Добавить правило вручную",
+      "target": "Add a rule manually"
+    },
+    {
+      "source": "Правил пока нет",
+      "target": "No rules yet"
+    },
+    {
+      "source": "«Файл» — отдельный мод или настройка. «Папка» — папка целиком.",
+      "target": "“File” is one mod or setting. “Folder” is the whole folder."
+    },
+    {
+      "source": "Вкл.",
+      "target": "On"
+    },
+    {
+      "source": "Редактор базы",
+      "target": "Base editor"
+    },
+    {
+      "source": "Правил нет",
+      "target": "No rules"
+    },
+    {
+      "source": "Нажмите «Правило…» или выберите файл или папку.",
+      "target": "Click “Rule…” or choose a file or folder."
+    },
+    {
+      "source": "Перед сохранением создаётся резервная копия.",
+      "target": "A backup is created before saving."
+    },
+    {
+      "source": "Есть несохранённые изменения.",
+      "target": "There are unsaved changes."
+    },
+    {
+      "source": "Загружен эталон. Нажмите «Сохранить».",
+      "target": "Stock rules loaded. Click “Save”."
+    },
+    {
+      "source": "Закрыть редактор базы",
+      "target": "Close base editor"
+    },
+    {
+      "source": "Закрыть без сохранения?`n`nНесохранённые изменения базы будут потеряны.",
+      "target": "Close without saving?\n\nUnsaved changes to the base will be lost."
+    },
+    {
+      "source": "Закрыть без сохранения?",
+      "target": "Close without saving?"
+    },
+    {
+      "source": "Несохранённые изменения базы будут потеряны.",
+      "target": "Unsaved changes to the base will be lost."
+    },
+    {
+      "source": "Загрузить эталонные правила wiki default?`n`nНесохранённые изменения в этом окне будут заменены. Сохранённая база изменится только после нажатия «Сохранить».",
+      "target": "Load the stock wiki default rules?\n\nUnsaved changes in this window will be replaced. The saved base changes only after clicking “Save”."
+    },
+    {
+      "source": "Загрузить эталонные правила wiki default?",
+      "target": "Load the stock wiki default rules?"
+    },
+    {
+      "source": "Несохранённые изменения в этом окне будут заменены. Сохранённая база изменится только после нажатия «Сохранить».",
+      "target": "Unsaved changes in this window will be replaced. The saved base changes only after clicking “Save”."
+    },
+    {
+      "source": "База wiki default сохранена.`n`nИзменения уже действуют во всех профилях.`nРезервная копия: profiles\\.backups\\$backupName",
+      "target": "wiki default base saved.\n\nThe changes are already active in all profiles.\nBackup: profiles\\.backups\\$backupName"
+    },
+    {
+      "source": "База wiki default сохранена.",
+      "target": "wiki default base saved."
+    },
+    {
+      "source": "Изменения уже действуют во всех профилях.",
+      "target": "The changes are already active in all profiles."
+    },
+    {
+      "source": "Новое правило",
+      "target": "New rule"
+    },
+    {
+      "source": "Изменить правило",
+      "target": "Edit rule"
+    },
+    {
+      "source": "Правило базы",
+      "target": "Base rule"
+    },
+    {
+      "source": "Новое правило базы",
+      "target": "New base rule"
+    },
+    {
+      "source": "Название",
+      "target": "Title"
+    },
+    {
+      "source": "Включено",
+      "target": "Enabled"
+    },
+    {
+      "source": "Обязательный источник",
+      "target": "Required source"
+    },
+    {
+      "source": "Только добавить",
+      "target": "Add only"
+    },
+    {
+      "source": "Только отсутствующие",
+      "target": "Missing only"
+    },
+    {
+      "source": "Заменить",
+      "target": "Replace"
+    },
+    {
+      "source": "Заменить одноимённые",
+      "target": "Replace existing"
+    },
+    {
+      "source": "Вики GTNH не рекомендует переносить папку config целиком.",
+      "target": "The GTNH wiki does not recommend migrating the entire config folder."
+    },
+    {
+      "source": "Wiki GTNH не рекомендует переносить папку config целиком.",
+      "target": "The GTNH wiki does not recommend migrating the entire config folder."
+    },
+    {
+      "source": "В папке mods лежат старые версии штатных модов GTNH. Для дополнительных модов выбирайте отдельные .jar-файлы.",
+      "target": "The mods folder contains older versions of GTNH mods. Choose individual .jar files for additional mods."
+    },
+    {
+      "source": "serverutilities может перезаписать новые права, дома и загрузку чанков.",
+      "target": "serverutilities may overwrite new permissions, homes, and chunk loading."
+    },
+    {
+      "source": "Существующие файлы не изменяются. Новые добавляются.",
+      "target": "Existing files are not changed. New files are added."
+    },
+    {
+      "source": "Одноимённые файлы заменяются с резервной копией. Новые добавляются.",
+      "target": "Existing files are replaced with a backup. New files are added."
+    },
+    {
+      "source": "Относительный путь от корня инстанса. Поддерживаются шаблоны * ? **.",
+      "target": "Relative path from the instance root. Wildcards * ? ** are supported."
+    },
+    {
+      "source": "Папка",
+      "target": "Folder"
+    },
+    {
+      "source": "Файл",
+      "target": "File"
+    },
+    {
+      "source": "Файлы в старом инстансе",
+      "target": "Files in the old instance"
+    },
+    {
+      "source": "Папка в старом инстансе",
+      "target": "Folder in the old instance"
+    },
+    {
+      "source": "Источник не найден",
+      "target": "Source not found"
+    },
+    {
+      "source": "папка",
+      "target": "folder"
+    },
+    {
+      "source": "файл",
+      "target": "file"
+    },
+    {
+      "source": "источник не найден",
+      "target": "source not found"
+    },
+    {
+      "source": "вкл.",
+      "target": "on"
+    },
+    {
+      "source": "Правил: 0",
+      "target": "Rules: 0"
+    },
+    {
+      "source": "Старый инстанс",
+      "target": "Old instance"
+    },
+    {
+      "source": "Нужен старый инстанс",
+      "target": "Old instance required"
+    },
+    {
+      "source": "Сначала укажите старый инстанс в главном окне.",
+      "target": "Select the old instance in the main window first."
+    },
+    {
+      "source": "Старый инстанс не найден:",
+      "target": "Old instance not found:"
+    },
+    {
+      "source": "Неверный путь:",
+      "target": "Invalid path:"
+    },
+    {
+      "source": "Путь вне старого инстанса:",
+      "target": "Path is outside the old instance:"
+    },
+    {
+      "source": "Это не файл.",
+      "target": "This is not a file."
+    },
+    {
+      "source": "Для файла укажите путь вместе с именем файла.",
+      "target": "For a file, enter the full path including the file name."
+    },
+    {
+      "source": "Введите название.",
+      "target": "Enter a name."
+    },
+    {
+      "source": "Не более 80 символов.",
+      "target": "At most 80 characters."
+    },
+    {
+      "source": "Такое название уже есть.",
+      "target": "That name is already in use."
+    },
+    {
+      "source": "Новый профиль",
+      "target": "New profile"
+    },
+    {
+      "source": "Создать",
+      "target": "Create"
+    },
+    {
+      "source": "Весь инстанс",
+      "target": "Entire instance"
+    },
+    {
+      "source": "Нет файлов",
+      "target": "No files"
+    },
+    {
+      "source": "Файл не найден",
+      "target": "File not found"
+    },
+    {
+      "source": "Не удалось открыть профиль:",
+      "target": "Could not open the profile:"
+    },
+    {
+      "source": "Не удалось перечитать профиль:",
+      "target": "Could not reload the profile:"
+    },
+    {
+      "source": "Не удалось прочитать эталон:",
+      "target": "Could not read the stock profile:"
+    },
+    {
+      "source": "Не удалось создать профиль:",
+      "target": "Could not create the profile:"
+    },
+    {
+      "source": "Не удалось сохранить базу:",
+      "target": "Could not save the base:"
+    },
+    {
+      "source": "Не удалось сохранить профиль:",
+      "target": "Could not save the profile:"
+    },
+    {
+      "source": "Не найден эталонный профиль:",
+      "target": "Stock profile not found:"
+    },
+    {
+      "source": "Файлы не добавлены.",
+      "target": "No files were added."
+    },
+    {
+      "source": "Часть файлов пропущена:",
+      "target": "Some files were skipped:"
+    },
+    {
+      "source": "Внимание",
+      "target": "Attention"
+    },
+    {
+      "source": "Добавить всю папку?",
+      "target": "Add the whole folder?"
+    },
+    {
+      "source": "Удалить правило",
+      "target": "Delete rule"
+    },
+    {
+      "source": "Добавить и заменить",
+      "target": "Add and replace"
+    },
+    {
+      "source": "Совпадает",
+      "target": "Matches"
+    },
+    {
+      "source": "Без изменений",
+      "target": "No changes"
+    },
+    {
+      "source": "Ошибка",
+      "target": "Error"
+    },
+    {
+      "source": "Ошибка отката",
+      "target": "Rollback error"
+    },
+    {
+      "source": "Выполняется или прервана",
+      "target": "Running or interrupted"
+    },
+    {
+      "source": "Завершена",
+      "target": "Completed"
+    },
+    {
+      "source": "Откат выполняется или прерван",
+      "target": "Rollback running or interrupted"
+    },
+    {
+      "source": "Откатана",
+      "target": "Rolled back"
+    },
+    {
+      "source": "Проверка возможности отката…",
+      "target": "Checking rollback possibility…"
+    },
+    {
+      "source": "Подготовка резервной копии…",
+      "target": "Preparing the backup…"
+    },
+    {
+      "source": "Проверка папок инстансов…",
+      "target": "Checking instance folders…"
+    },
+    {
+      "source": "План готов.",
+      "target": "Plan ready."
+    },
+    {
+      "source": "Проверка отменена пользователем.",
+      "target": "The check was cancelled by the user."
+    },
+    {
+      "source": "Путь",
+      "target": "Path"
+    },
+    {
+      "source": "Изменён",
+      "target": "Modified"
+    },
+    {
+      "source": "Размер",
+      "target": "Size"
+    },
+    {
+      "source": "JSON-файлы профилей на диске",
+      "target": "Profile JSON files on disk"
+    },
+    {
+      "source": "Здесь лежат wiki-default и ваши my-*.profile.json.",
+      "target": "Contains wiki-default and your my-*.profile.json files."
+    },
+    {
+      "source": "Автоматы: избранное",
+      "target": "Vending machines: favorites"
+    },
+    {
+      "source": "ESM: звуки",
+      "target": "ESM: sounds"
+    },
+    {
+      "source": "Ресурспаки",
+      "target": "Resource packs"
+    },
+    {
+      "source": "Миры и NEI",
+      "target": "Worlds and NEI"
+    },
+    {
+      "source": "Схематики",
+      "target": "Schematics"
+    },
+    {
+      "source": "Скриншоты",
+      "target": "Screenshots"
+    },
+    {
+      "source": "Шейдерпаки",
+      "target": "Shader packs"
+    },
+    {
+      "source": "★ backups — необязательно",
+      "target": "★ backups — optional"
+    },
+    {
+      "source": "★ serverutilities — осторожно",
+      "target": "★ serverutilities — use with caution"
+    },
+    {
+      "source": "База: wiki default · $($profile.BaseRuleCount) правил · здесь не изменяется",
+      "target": "Base: wiki default · $($profile.BaseRuleCount) rules · not changed here"
+    },
+    {
+      "source": "Правил: $($rules.Count)",
+      "target": "Rules: $($rules.Count)"
+    },
+    {
+      "source": "Профиль «$($profile.Name)»",
+      "target": "Profile “$($profile.Name)”"
+    },
+    {
+      "source": "Уникальные правила — $($profile.Name)",
+      "target": "Unique rules — $($profile.Name)"
+    },
+    {
+      "source": "Редактор базы wiki default — GTNH Migrator",
+      "target": "wiki default base editor — GTNH Migrator"
+    },
+    {
+      "source": "Мой GTNH",
+      "target": "My GTNH"
+    },
+    {
+      "source": "Мой GTNH $number",
+      "target": "My GTNH $number"
+    },
+    {
+      "source": "wiki default + уникальные правила",
+      "target": "wiki default + unique rules"
+    },
+    {
+      "source": "wiki default · изменения затрагивают все профили",
+      "target": "wiki default · changes affect all profiles"
+    },
+    {
+      "source": "Неизвестный параметр",
+      "target": "Unknown parameter"
+    },
+    {
+      "source": "Предупреждение",
+      "target": "Warning"
+    },
+    {
+      "source": "Откатить миграцию от {0} · состояние: {1}",
+      "target": "Roll back migration from {0} · state: {1}"
+    },
+    {
+      "source": "Не удалось выполнить миграцию.",
+      "target": "Could not execute the migration."
+    },
+    {
+      "source": "Не удалось выполнить откат.",
+      "target": "Could not perform the rollback."
+    },
+    {
+      "source": "Не удалось построить план.",
+      "target": "Could not build the plan."
+    },
+    {
+      "source": "Не удалось показать профили:",
+      "target": "Could not show the profiles:"
+    },
+    {
+      "source": "Ошибка редактора базы:",
+      "target": "Base editor error:"
+    },
+    {
+      "source": "Ошибка редактора профиля:",
+      "target": "Profile editor error:"
+    },
+    {
+      "source": "Ошибка обработчика завершения:",
+      "target": "Completion handler error:"
+    },
+    {
+      "source": "Ошибка окна профилей:",
+      "target": "Profiles window error:"
+    },
+    {
+      "source": "Внутренняя ошибка интерфейса:",
+      "target": "Internal UI error:"
+    },
+    {
+      "source": "Восстановлено:",
+      "target": "Restored:"
+    },
+    {
+      "source": "Удалено:",
+      "target": "Removed:"
+    },
+    {
+      "source": "Ошибка:",
+      "target": "Error:"
+    },
+    {
+      "source": "Предупреждение:",
+      "target": "Warning:"
+    },
+    {
+      "source": "Правил:",
+      "target": "Rules:"
+    },
+    {
+      "source": "Правила:",
+      "target": "Rules:"
+    },
+    {
+      "source": "Проблемы:",
+      "target": "Problems:"
+    },
+    {
+      "source": "Проверка:",
+      "target": "Check:"
+    },
+    {
+      "source": "Обновить:",
+      "target": "Refresh:"
+    },
+    {
+      "source": "Уже откатано.",
+      "target": "Already rolled back."
+    },
+    {
+      "source": "Неизвестный язык интерфейса.",
+      "target": "Unknown interface language."
+    },
+    {
+      "source": "Неизвестный профиль.",
+      "target": "Unknown profile."
+    },
+    {
+      "source": "Добавить",
+      "target": "Add"
+    },
+    {
+      "source": "Рекомендации wiki GTNH (Installing and Migrating). config и mods целиком не переносятся; свои файлы и папки добавляйте в «Уникальные правила».",
+      "target": "Wiki GTNH recommendations (Installing and Migrating). Do not copy config or mods as a whole; add your own files and folders in “Unique rules”."
+    },
+    {
+      "source": "Укажите папку .minecraft внутри инстанса:",
+      "target": "Select the .minecraft folder inside the instance:"
+    },
+    {
+      "source": "Папка .minecraft не найдена:",
+      "target": "Folder .minecraft not found:"
+    },
+    {
+      "source": "{0:N2} ГБ",
+      "target": "{0:N2} GB"
+    },
+    {
+      "source": "{0:N1} МБ",
+      "target": "{0:N1} MB"
+    },
+    {
+      "source": "{0:N1} КБ",
+      "target": "{0:N1} KB"
+    },
+    {
+      "source": "{0} Б",
+      "target": "{0} B"
+    },
+    {
+      "source": "Профиль: {0}",
+      "target": "Profile: {0}"
+    },
+    {
+      "source": "Источник: {0}",
+      "target": "Source: {0}"
+    },
+    {
+      "source": "Назначение: {0}",
+      "target": "Target: {0}"
+    },
+    {
+      "source": "Правил: {0}   Добавить: {1}   Заменить: {2}   Пропустить: {3}   Без изменений: {4}   С ошибками: {5}   Предупреждений: {6}",
+      "target": "Rules: {0}   Add: {1}   Replace: {2}   Skip: {3}   Unchanged: {4}   Errors: {5}   Warnings: {6}"
+    },
+    {
+      "source": "Объём копирования: {0}   Резервная копия заменяемых файлов: {1}",
+      "target": "Copy volume: {0}   Backup of replaced files: {1}"
+    },
+    {
+      "source": "Уникальных правил включено: {0}; база: {1} правил",
+      "target": "Unique rules enabled: {0}; base rules: {1}"
+    },
+    {
+      "source": "Правила ({0})",
+      "target": "Rules ({0})"
+    },
+    {
+      "source": "Ошибки и предупреждения ({0})",
+      "target": "Errors and warnings ({0})"
+    },
+    {
+      "source": "Будет затронуто правил: {0}.",
+      "target": "Rules affected: {0}."
+    },
+    {
+      "source": "Изменений нет: добавлять или заменять нечего.",
+      "target": "No changes: nothing to add or replace."
+    },
+    {
+      "source": "План содержит ошибки — выполнение заблокировано.",
+      "target": "The plan contains errors — execution is blocked."
+    },
+    {
+      "source": "Отменено пользователем.",
+      "target": "Cancelled by user."
+    },
+    {
+      "source": "Выполняется миграция…",
+      "target": "Running the migration…"
+    },
+    {
+      "source": "Изменений нет.",
+      "target": "No changes."
+    },
+    {
+      "source": "Затронуто правил: {0}",
+      "target": "Rules affected: {0}"
+    },
+    {
+      "source": "Скопировано: {0}",
+      "target": "Copied: {0}"
+    },
+    {
+      "source": "Резервная копия: {0}",
+      "target": "Backup: {0}"
+    },
+    {
+      "source": "Для отката: .\\Invoke-GtnhMigration.ps1 Rollback -RunDirectory \"<папка резервной копии>\"",
+      "target": "To roll back: .\\Invoke-GtnhMigration.ps1 Rollback -RunDirectory \"<backup folder>\""
+    },
+    {
+      "source": "Для этого целевого инстанса нет активной миграции для отката.",
+      "target": "This target instance has no active migration to roll back."
+    },
+    {
+      "source": "Найдена последняя активная миграция: {0} ({1})",
+      "target": "Latest active migration found: {0} ({1})"
+    },
+    {
+      "source": "Откатить миграцию из {0}?",
+      "target": "Roll back the migration from {0}?"
+    },
+    {
+      "source": "Выполняется откат…",
+      "target": "Running the rollback…"
+    },
+    {
+      "source": "Восстановлено файлов: {0}",
+      "target": "Files restored: {0}"
+    },
+    {
+      "source": "Удалено добавленных файлов: {0}",
+      "target": "Added files removed: {0}"
+    },
+    {
+      "source": "Непустые созданные папки оставлены: {0}",
+      "target": "Non-empty created folders left in place: {0}"
+    },
+    {
+      "source": "Записей о миграциях нет.",
+      "target": "No migration records."
+    },
+    {
+      "source": "История миграций ({0})",
+      "target": "Migration history ({0})"
+    },
+    {
+      "source": "Профиль: {0}   Цель: {1}",
+      "target": "Profile: {0}   Target: {1}"
+    },
+    {
+      "source": "Ошибка: {0}",
+      "target": "Error: {0}"
+    },
+    {
+      "source": "Ошибка: ",
+      "target": "Error: "
+    },
+    {
+      "source": "Для Plan/Apply нужны параметры -SourceRoot, -TargetRoot и -ProfilePath.",
+      "target": "Plan/Apply requires -SourceRoot, -TargetRoot, and -ProfilePath."
+    },
+    {
+      "source": "Пользовательский профиль должен расширять wiki-default (поле \"extends\" в JSON).",
+      "target": "A custom profile must extend wiki-default (the \"extends\" field in JSON)."
+    },
+    {
+      "source": "Для Rollback нужен -TargetRoot (последняя активная миграция) или -RunDirectory.",
+      "target": "Rollback requires -TargetRoot (latest active migration) or -RunDirectory."
+    },
+    {
+      "source": "АКТИВНА",
+      "target": "ACTIVE"
+    },
+    {
+      "source": "неактивна",
+      "target": "inactive"
+    },
+    {
+      "source": "  Профиль: {0}   Цель: {1}",
+      "target": "  Profile: {0}   Target: {1}"
+    },
+    {
+      "source": "  Резервная копия: {0}",
+      "target": "  Backup: {0}"
+    },
+    {
+      "source": "В новом инстансе — тот же путь. Недостающие папки создаются автоматически.",
+      "target": "The new instance uses the same path. Missing folders are created automatically."
+    },
+    {
+      "source": "Сохранить этот путь?",
+      "target": "Save this path?"
+    },
+    {
+      "source": "Нажмите «Файл» или «Папка».",
+      "target": "Click “File” or “Folder”."
+    },
+    {
+      "source": "Без изменений: ",
+      "target": "No changes: "
+    },
+    {
+      "source": "Папки .minecraft",
+      "target": ".minecraft folders"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "^wiki default · ([0-9]+) правил$",
+      "replacement": "wiki default · $1 rules"
+    },
+    {
+      "pattern": "^База: wiki default \\(([0-9]+)\\) · уникальных правил: ([0-9]+)$",
+      "replacement": "Base: wiki default ($1) · unique rules: $2"
+    },
+    {
+      "pattern": "^Уникальные правила: ([0-9]+)…$",
+      "replacement": "Unique rules: $1…"
+    },
+    {
+      "pattern": "^Уникальные правила…$",
+      "replacement": "Unique rules…"
+    },
+    {
+      "pattern": "^Правил: ([0-9]+) · сравнение по правилам$",
+      "replacement": "Rules: $1 · compared by rules"
+    },
+    {
+      "pattern": "^Правил: ([0-9]+) · сравнение по правилам · уникальных правил: ([0-9]+)$",
+      "replacement": "Rules: $1 · compared by rules · unique rules: $2"
+    },
+    {
+      "pattern": "^Правила \\(([0-9]+)\\)$",
+      "replacement": "Rules ($1)"
+    },
+    {
+      "pattern": "^Проблемы \\(([0-9]+)\\)$",
+      "replacement": "Problems ($1)"
+    },
+    {
+      "pattern": "^Ошибка профиля: (.*)$",
+      "replacement": "Profile error: $1"
+    },
+    {
+      "pattern": "^Правил: ([0-9]+)$",
+      "replacement": "Rules: $1"
+    },
+    {
+      "pattern": "^Профиль «(.*)»$",
+      "replacement": "Profile “$1”"
+    },
+    {
+      "pattern": "^Уникальные правила — (.*)$",
+      "replacement": "Unique rules — $1"
+    },
+    {
+      "pattern": "^База: wiki default · ([0-9]+) правил · здесь не изменяется$",
+      "replacement": "Base: wiki default · $1 rules · not changed here"
+    },
+    {
+      "pattern": "^База wiki default · ([0-9]+) правил · здесь не изменяется$",
+      "replacement": "Base: wiki default · $1 rules · not changed here"
+    },
+    {
+      "pattern": "^Мой GTNH ([0-9]+)$",
+      "replacement": "My GTNH $1"
+    },
+    {
+      "pattern": "^Сканирование: найдено файлов — ([0-9]+)$",
+      "replacement": "Scanning: files found — $1"
+    },
+    {
+      "pattern": "^Правило «(.*)»: сканирование…$",
+      "replacement": "Rule “$1”: scanning…"
+    },
+    {
+      "pattern": "^Проверка плана: ([0-9]+) из ([0-9]+)$",
+      "replacement": "Checking plan: $1 of $2"
+    },
+    {
+      "pattern": "^Перенос по правилу: (.*)…$",
+      "replacement": "Migrating by rule: $1…"
+    },
+    {
+      "pattern": "^Откат: (.*)$",
+      "replacement": "Rollback: $1"
+    },
+    {
+      "pattern": "^Правил к переносу: ([0-9]+)$",
+      "replacement": "Rules to migrate: $1"
+    },
+    {
+      "pattern": "^  добавить: ([0-9]+)$",
+      "replacement": "  add: $1"
+    },
+    {
+      "pattern": "^  заменить или дополнить: ([0-9]+)$",
+      "replacement": "  replace or add: $1"
+    },
+    {
+      "pattern": "^  пропустить: ([0-9]+)$",
+      "replacement": "  skip: $1"
+    },
+    {
+      "pattern": "^  без изменений: ([0-9]+)$",
+      "replacement": "  unchanged: $1"
+    },
+    {
+      "pattern": "^Объём копирования: (.+)$",
+      "replacement": "Copy volume: $1"
+    },
+    {
+      "pattern": "^Резервная копия заменяемых файлов: (.+)$",
+      "replacement": "Backup of replaced files: $1"
+    },
+    {
+      "pattern": "^Правил к переносу: ([0-9]+) · (.+) · резервная копия: (.+) · предупреждений: ([0-9]+)\\.$",
+      "replacement": "Rules to migrate: $1 · $2 · backup: $3 · warnings: $4."
+    },
+    {
+      "pattern": "^Правил к переносу: ([0-9]+) · (.+) · резервная копия: (.+)\\.$",
+      "replacement": "Rules to migrate: $1 · $2 · backup: $3."
+    },
+    {
+      "pattern": "^Правил к переносу: ([0-9]+) · (.+)\\.$",
+      "replacement": "Rules to migrate: $1 · $2."
+    },
+    {
+      "pattern": "^Правил с ошибками: ([0-9]+) · ошибок проверки: ([0-9]+) · предупреждений: ([0-9]+) — выполнение заблокировано\\.$",
+      "replacement": "Rules with errors: $1 · validation errors: $2 · warnings: $3 — execution blocked."
+    },
+    {
+      "pattern": "^Правил с ошибками: ([0-9]+) · ошибок проверки: ([0-9]+) — выполнение заблокировано\\.$",
+      "replacement": "Rules with errors: $1 · validation errors: $2 — execution blocked."
+    },
+    {
+      "pattern": "^План готов · предупреждений: ([0-9]+)\\.$",
+      "replacement": "Plan ready · warnings: $1."
+    },
+    {
+      "pattern": "^Изменений нет · предупреждений: ([0-9]+)\\.$",
+      "replacement": "No changes · warnings: $1."
+    },
+    {
+      "pattern": "^Ошибок: ([0-9]+) · предупреждений: ([0-9]+)\\.$",
+      "replacement": "Errors: $1 · warnings: $2."
+    },
+    {
+      "pattern": "^Ошибок: ([0-9]+)\\.$",
+      "replacement": "Errors: $1."
+    },
+    {
+      "pattern": "^Готово: правил затронуто — ([0-9]+)\\.$",
+      "replacement": "Done: rules affected — $1."
+    },
+    {
+      "pattern": "^Затронуто правил: ([0-9]+)$",
+      "replacement": "Rules affected: $1"
+    },
+    {
+      "pattern": "^Скопировано: (.+)$",
+      "replacement": "Copied: $1"
+    },
+    {
+      "pattern": "^Резервная копия:$",
+      "replacement": "Backup:"
+    },
+    {
+      "pattern": "^Восстановлено: ([0-9]+)$",
+      "replacement": "Restored: $1"
+    },
+    {
+      "pattern": "^Удалено: ([0-9]+)$",
+      "replacement": "Removed: $1"
+    },
+    {
+      "pattern": "^Восстановлено: ([0-9]+) · удалено: ([0-9]+)$",
+      "replacement": "Restored: $1 · removed: $2"
+    },
+    {
+      "pattern": "^Откат выполнен: \\+([0-9]+) / -([0-9]+)\\.$",
+      "replacement": "Rollback complete: +$1 / -$2."
+    },
+    {
+      "pattern": "^Откатить миграцию от (.*)\\?$",
+      "replacement": "Roll back migration from $1?"
+    },
+    {
+      "pattern": "^Миграция от (.*) не завершена \\((.*)\\)\\.$",
+      "replacement": "Migration from $1 is incomplete ($2)."
+    },
+    {
+      "pattern": "^Откатить миграцию от (.*) · состояние: (.*)$",
+      "replacement": "Roll back migration from $1 · state: $2"
+    },
+    {
+      "pattern": "^Ошибка GTNH Migrator\\.",
+      "replacement": "GTNH Migrator error."
+    },
+    {
+      "pattern": "^Файлов в сравнении: ([0-9]+)$",
+      "replacement": "Files compared: $1"
+    },
+    {
+      "pattern": "^новых: ([0-9]+)$",
+      "replacement": "new: $1"
+    },
+    {
+      "pattern": "^заменить: ([0-9]+)$",
+      "replacement": "replace: $1"
+    },
+    {
+      "pattern": "^без изменений: ([0-9]+)$",
+      "replacement": "unchanged: $1"
+    },
+    {
+      "pattern": "^уже есть: ([0-9]+)$",
+      "replacement": "already present: $1"
+    },
+    {
+      "pattern": "^предупреждений: ([0-9]+)$",
+      "replacement": "warnings: $1"
+    },
+    {
+      "pattern": "^ошибок: ([0-9]+)$",
+      "replacement": "errors: $1"
+    },
+    {
+      "pattern": "^JSON-файлов: ([0-9]+) · файлы можно редактировать вручную, затем нажмите «Обновить» в главном окне\\.$",
+      "replacement": "JSON files: $1 · edit them manually, then click “Refresh” in the main window."
+    },
+    {
+      "pattern": "^([0-9]+(?:[.,][0-9]+)?) Б$",
+      "replacement": "$1 B"
+    },
+    {
+      "pattern": "^(.+) КБ$",
+      "replacement": "$1 KB"
+    },
+    {
+      "pattern": "^(.+) МБ$",
+      "replacement": "$1 MB"
+    },
+    {
+      "pattern": "^(.+) ГБ$",
+      "replacement": "$1 GB"
+    },
+    {
+      "pattern": "^wiki default · папка$",
+      "replacement": "wiki default · folder"
+    },
+    {
+      "pattern": "^wiki default · файл$",
+      "replacement": "wiki default · file"
+    },
+    {
+      "pattern": "^wiki default · источник не найден$",
+      "replacement": "wiki default · source not found"
+    },
+    {
+      "pattern": "^Удалить правило «(.*)»\\?$",
+      "replacement": "Delete rule “$1”?"
+    },
+    {
+      "pattern": "^«(.*)» уже входит в wiki default\\. Изменить базу можно кнопкой «Изменить базу…»\\.$",
+      "replacement": "“$1” is already part of wiki default. Use “Edit base…” to change the base."
+    },
+    {
+      "pattern": "^«(.*)» уже добавлено\\.$",
+      "replacement": "“$1” is already added."
+    },
+    {
+      "pattern": "^(.*) — уже в wiki default$",
+      "replacement": "$1 — already in wiki default"
+    },
+    {
+      "pattern": "^(.*) — уже добавлено$",
+      "replacement": "$1 — already added"
+    },
+    {
+      "pattern": "^Резервная копия: profiles\\\\\\.backups\\\\(.+)$",
+      "replacement": "Backup: profiles\\\\.backups\\\\$1"
+    },
+    {
+      "pattern": "^База wiki default сохранена\\.$",
+      "replacement": "wiki default base saved."
+    },
+    {
+      "pattern": "^Изменения уже действуют во всех профилях\\.$",
+      "replacement": "The changes are already active in all profiles."
+    },
+    {
+      "pattern": "^Неизвестный язык интерфейса: (.*?)\\. Доступны ru_RU и en_US\\.$",
+      "replacement": "Unsupported interface language: $1. Available: ru_RU and en_US."
+    },
+    {
+      "pattern": "^Неподдерживаемый язык интерфейса: (.*)$",
+      "replacement": "Unsupported interface language: $1"
+    }
+  ]
+}
